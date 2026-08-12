@@ -4,7 +4,7 @@ Landing page profissional desenvolvida para apresentar o trabalho, os serviços 
 
 ## 🔗 Projeto
 
-[**Acessar projeto**](SEU-LINK-AQUI)
+[**Acessar projeto**](https://alexandrelimafotografia.vercel.app/)
 
 ## 🖼️ Preview
 
