@@ -1,0 +1,43 @@
+:root {
+
+    /* ========== FONTS ============ */
+    
+    --font-title: "Cormorant Garamond", serif;
+    --font-text: "Manrope", sans-serif;
+
+
+    /* ========= COLORS =========== */
+
+    --color-background: #050505;
+    --color-surface: #0D0D0D;
+
+    --color-primary: #1D5BFF;
+    --color-primary-hover: #3A73FF;
+
+    --color-white: #F5F5F5;
+    --color-gray: #BDBDBD;
+
+    --color-border: rgba(255, 255, 255, 0.08);
+
+
+    /* ========== CONTAINER =========== */
+
+    --container-width: 1200px;
+
+
+    /* =========== SPACING ============ */
+
+    --section-padding: 7rem 1.5rem;
+
+
+    /* =========== BORDER RADIUS ============ */
+
+    --radius-sm: .4rem;
+    --radius-md: .8rem;
+    --radius-lg: 1.2rem;
+
+
+    /* ========== TRANSITION =============== */
+
+    --transition: .3s ease;
+}

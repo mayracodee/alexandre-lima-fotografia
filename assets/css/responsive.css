@@ -1,0 +1,461 @@
+/* ==========================================
+   TABLET / NOTEBOOK MENOR
+========================================== */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    /* ---------- NAVBAR ---------- */
+
+    .logo img {
+        width: 110px;
+    }
+
+    .nav-list {
+        gap: 1.5rem;
+    }
+
+    .nav-link {
+        font-size: .8rem;
+    }
+
+    .button-budget {
+        padding: .9rem 1.2rem;
+        font-size: .75rem;
+    }
+
+    /* ---------- HERO ---------- */
+
+    .hero-content {
+        gap: 2rem;
+    }
+
+    .hero-text {
+        max-width: 32rem;
+    }
+
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .hero-image img {
+        width: 30rem;
+    }
+
+
+    /* ---------- SOCIAL MEDIA ---------- */
+
+    .social-content {
+        gap: 2rem;
+    }
+
+    .social-text {
+        max-width: 30rem;
+    }
+
+    .social-title {
+        font-size: 3rem;
+    }
+
+    .social-visual {
+        min-height: 28rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* ---------- HEADER ---------- */
+
+    .nav-list,
+    .button-budget {
+        display: none;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .nav-list.active {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        padding: 2rem;
+        background-color: var(--color-background);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        width: 24px;
+        padding: 0;
+        background: none;
+        border: none;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 24px;
+        height: 1px;
+        background-color: white;
+        transition: transform .3s ease, opacity .3s ease;
+    }
+
+    .logo img {
+        width: 10rem;
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg);
+    }
+
+
+    /* ---------- HERO ---------- */
+
+    .hero {
+        padding-top: 3rem;
+        padding-bottom: 4rem;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero .section-divider {
+        margin-bottom: 3rem;
+    }
+
+    .hero-title {
+        font-size: 3.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-description {
+        font-size: .95rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-button {
+        padding: 1rem 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 17rem;
+        display: block;
+        margin-inline: auto;
+    }
+
+
+    /* ---------- HERO STATS ---------- */
+
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 0;
+        row-gap: 3rem;
+        margin-top: 2rem;
+    }
+
+    .hero-stat {
+        padding-inline: 1rem;
+        border-right: none;
+    }
+
+    .hero-stat svg {
+        width: 1.7rem;
+        height: 1.7rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-stat-number {
+        font-size: 2.8rem;
+        margin-bottom: .5rem;
+    }
+
+    .hero-stat-title {
+        font-size: .7rem;
+        line-height: 1.5;
+    }
+
+    .hero-image img {
+        animation: lens-focus 3s ease-in-out infinite;
+    }
+
+    @keyframes lens-focus {
+
+        0%,
+        65% {
+            transform: rotate(0deg);
+        }
+
+        70% {
+            transform: rotate(16deg);
+        }
+
+        78% {
+            transform: rotate(16deg);
+        }
+
+        83% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(0deg);
+        }
+    }
+
+
+    /* ---------- SOBRE ---------- */
+
+    .about {
+        padding-block: 4rem;
+    }
+
+    .about .container {
+        max-width: 100%;
+    }
+
+    .about .section-divider {
+        margin-bottom: 2.5rem;
+    }
+
+    .about-title {
+        margin-bottom: 2.5rem;
+        font-size: 3rem;
+        line-height: 1.15;
+    }
+
+    .about-content {
+        gap: 2rem;
+    }
+
+    .about-block {
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+
+    .about-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .about-block p {
+        font-size: .95rem;
+        line-height: 1.8;
+    }
+
+
+    /* ---------- PORTFÓLIO ---------- */
+
+    .portfolio {
+        padding-block: 4rem;
+    }
+
+    .portfolio .section-divider {
+        margin-bottom: 2.5rem;
+    }
+
+    .portfolio-heading {
+        margin-bottom: 2.5rem;
+    }
+
+
+    /* ---------- SOCIAL MEDIA ---------- */
+
+    .social-media {
+        padding-block: 4rem;
+    }
+
+    .social-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .social-text {
+        max-width: 100%;
+    }
+
+    .social-title {
+        font-size: 3rem;
+        line-height: 1.15;
+        margin-bottom: 2rem;
+    }
+
+    /* Composição visual agora é uma única imagem */
+
+    .social-visual {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .social-visual img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* ---------- QUOTE ---------- */
+
+    .social-quote {
+        margin-top: 3rem;
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+
+    .social-quote-mark {
+        font-size: 3.5rem;
+    }
+
+    .social-quote p {
+        font-size: 1.1rem;
+    }
+
+
+    /* ---------- SERVIÇOS SOCIAL MEDIA ---------- */
+
+    .social-services {
+        margin-top: 4rem;
+    }
+
+    .social-services-heading {
+        margin-bottom: 2.5rem;
+    }
+
+    .social-services-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .social-service {
+        padding: 1.5rem 1rem;
+        border-right: 1px solid var(--color-border);
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .social-service:nth-child(2n) {
+        border-right: none;
+    }
+
+    .social-service:nth-child(n + 3) {
+        border-bottom: none;
+    }
+
+    .social-service:first-child {
+        padding-left: 1rem;
+    }
+
+    .social-service:last-child {
+        padding-right: 1rem;
+    }
+
+    .social-service svg {
+        width: 2rem;
+        height: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .social-service h4 {
+        font-size: .8rem;
+        margin-bottom: .7rem;
+    }
+
+    .social-service p {
+        font-size: .8rem;
+        line-height: 1.7;
+    }
+
+
+    /* ---------- PREMIAÇÕES ---------- */
+
+    .awards {
+        padding-block: 4rem;
+    }
+
+    .awards-heading {
+        margin-bottom: 3rem;
+    }
+
+    .awards-title {
+        font-size: 3rem;
+        line-height: 1.15;
+        text-align: center;
+    }
+
+    .awards-list {
+        grid-template-columns: 1fr;
+    }
+
+    .award {
+        padding: 2.5rem 1.5rem;
+        border: none;
+    }
+
+    .award+.award {
+        border-top: 1px solid var(--color-border);
+    }
+
+    .award:first-child {
+        border-right: none;
+    }
+
+    .award-position {
+        font-size: 4rem;
+    }
+
+    .award-name {
+        font-size: 1.5rem;
+    }
+
+
+    /* ---------- CONTATO ---------- */
+
+    .contact {
+        padding-block: 4rem;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .contact-heading {
+        max-width: 100%;
+    }
+
+    .contact-title {
+        font-size: 3rem;
+    }
+
+}
